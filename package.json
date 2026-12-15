@@ -1,0 +1,41 @@
+{
+  "author": "DanielVerse",
+  "bin": {
+    "answerdesk-mcp-server": "index.js"
+  },
+  "description": "Free MCP server for support knowledge bases: extractive cited answers, TF-IDF search, chunking, FAQ CSV parsing, coverage and conversation analytics. Retrieval only, no LLM.",
+  "engines": {
+    "node": ">=18"
+  },
+  "files": [
+    "index.js",
+    "lib/core.js",
+    "README.md",
+    "LICENSE",
+    "server.json"
+  ],
+  "homepage": "https://answerdesk-demo.pages.dev",
+  "keywords": [
+    "mcp",
+    "model-context-protocol",
+    "customer-support",
+    "knowledge-base",
+    "rag",
+    "retrieval",
+    "chatbot",
+    "helpdesk"
+  ],
+  "license": "MIT",
+  "main": "index.js",
+  "mcpName": "io.github.danielpanda19960118/answerdesk-mcp",
+  "name": "answerdesk-mcp-server",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/danielpanda19960118/answerdesk-mcp.git"
+  },
+  "scripts": {
+    "start": "node index.js",
+    "test": "node --test test/server.test.js"
+  },
+  "version": "1.0.0"
+}
